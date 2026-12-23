@@ -7,7 +7,7 @@ with a focus on system design, testing, and clean, maintainable code.
 ## Featured projects
 
 - **[Vacation Budget Estimator](https://github.com/AvivE453/IL_Vacation_Budget_Estimator)** ([live](https://d2r41mkrvtiz2x.cloudfront.net)):
-  full-stack FastAPI + React app that prices trips to 103 destinations from 40K+ flight prices.
+  full-stack FastAPI + React app that prices trips to 103 destinations from 200K+ flight prices.
   Python ETL over 3 APIs, PostgreSQL, deployed serverless on AWS with Terraform.
 - **[AI LeetCode Coach](https://github.com/AvivE453/leetcode-coach)**:
   Claude-powered coding coach with SM-2 spaced repetition and an execution-based
